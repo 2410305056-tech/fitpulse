@@ -1,0 +1,47 @@
+[
+  {
+    "id": "wp-101",
+    "exercise": "Barbell Bench Press",
+    "muscleGroup": "Chest",
+    "sets": 4,
+    "reps": 6,
+    "weightKg": 95,
+    "date": "2026-12-02"
+  },
+  {
+    "id": "wp-102",
+    "exercise": "Deadlift",
+    "muscleGroup": "Back",
+    "sets": 3,
+    "reps": 5,
+    "weightKg": 150,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "wp-103",
+    "exercise": "Barbell Back Squat",
+    "muscleGroup": "Legs",
+    "sets": 4,
+    "reps": 8,
+    "weightKg": 125,
+    "date": "2026-11-30"
+  },
+  {
+    "id": "wp-104",
+    "exercise": "Overhead Shoulder Press",
+    "muscleGroup": "Shoulders",
+    "sets": 4,
+    "reps": 8,
+    "weightKg": 62.5,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "wp-105",
+    "exercise": "EZ-Bar Bicep Curl",
+    "muscleGroup": "Arms",
+    "sets": 3,
+    "reps": 10,
+    "weightKg": 40,
+    "date": "2026-11-28"
+  }
+]
