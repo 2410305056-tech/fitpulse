@@ -2,6 +2,11 @@
 
 FitPulse is a full-stack workout tracking and personal record (PR) analytics dashboard built with React, Tailwind CSS, and Node.js/Express. It lets lifters log sets, reps, and weights across major muscle groups, automatically highlights max-weight Personal Records, calculates training volume, and persists logs locally in JSON.
 
+## Live Deployments
+
+- **Live Frontend (Vercel):** [https://fitpulse-dun.vercel.app](https://fitpulse-dun.vercel.app)
+- **Live Backend (Render):** [https://fitpulse-4066.onrender.com](https://fitpulse-4066.onrender.com)
+
 ## Tech Stack
 
 - **Frontend:** React 18, Vite 6, Tailwind CSS 3, Lucide React icons
